@@ -1,5 +1,5 @@
 # Full local stack: PostgreSQL + DeenPath (API and website on http://localhost:8000)
-#   cp .env.example .env    # then fill in the values
+#   copy .env.example to .env (works as-is for a local trial)
 #   docker compose up --build
 # Only the database:  docker compose up -d db   (for local development with npm run dev / uvicorn)
 services:
@@ -11,7 +11,7 @@ services:
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
       POSTGRES_DB: deenpath
     ports:
-      - "5432:5432"
+      - "127.0.0.1:5432:5432"  # reachable from this computer only
     volumes:
       - deenpath_pgdata:/var/lib/postgresql/data
     healthcheck:
@@ -31,10 +31,11 @@ services:
       # Inside Docker the database host is the "db" service, not localhost
       DATABASE_URL: postgresql+psycopg://deenpath:${POSTGRES_PASSWORD}@db:5432/deenpath
       ENVIRONMENT: production
+      FRONTEND_DIST_DIR: /app/frontend/dist  # the website built inside the image
       FRONTEND_URL: http://localhost:8000
       FORWARDED_ALLOW_IPS: 127.0.0.1
     ports:
-      - "8000:8000"
+      - "127.0.0.1:8000:8000"
 
 volumes:
   deenpath_pgdata:

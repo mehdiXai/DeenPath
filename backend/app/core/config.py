@@ -71,6 +71,12 @@ class Settings(BaseSettings):
     frontend_dist_dir: str | None = None
     backend_url: str = "http://localhost:8000"
 
+    @field_validator("frontend_dist_dir", mode="before")
+    @classmethod
+    def _empty_is_unset(cls, v):
+        # An empty line in .env (FRONTEND_DIST_DIR=) must not override the image's value with "".
+        return v or None
+
     @field_validator("database_url")
     @classmethod
     def _normalise_db_url(cls, v: str) -> str:

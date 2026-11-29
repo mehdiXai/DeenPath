@@ -104,3 +104,10 @@ def test_access_log_drops_queries_and_ip_addresses():
     PrivacyAccessLogFilter().filter(record)
     line = record.getMessage()
     assert "203.0.113.7" not in line and "q=" not in line and "/search" in line
+
+
+def test_empty_frontend_dist_dir_means_unset(monkeypatch):
+    from app.core.config import Settings
+
+    monkeypatch.setenv("FRONTEND_DIST_DIR", "")
+    assert Settings(_env_file=None).frontend_dist_dir is None

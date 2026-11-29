@@ -1,20 +1,19 @@
-   # Guide : récupérer DeenPath, le mettre sur GitHub et l'héberger
+# Guide : récupérer DeenPath, le mettre sur GitHub et l'héberger
 
 Ce guide te permet de tout faire **seule**, sur un autre ordinateur, étape par étape.
 Durée totale : environ 1 h la première fois.
 
 ---
 
-## Étape 0 — Sécurité (à faire en premier)
+## Étape 0 — Protéger tes clés API
 
-Les clés API (Gemini, UmmahAPI) ont été écrites en clair dans la conversation. Par précaution :
-
-1. **Gemini** : va sur <https://aistudio.google.com/apikey>, supprime l'ancienne clé et crée-en une nouvelle.
-2. **UmmahAPI** : va dans ton compte sur <https://www.ummahapi.com>, régénère la clé si c'est possible.
-3. Ne mets **jamais** ces clés dans un fichier envoyé sur GitHub. Elles vont uniquement dans le fichier
+1. Les clés **Gemini** (<https://aistudio.google.com/apikey>) et **UmmahAPI** (<https://www.ummahapi.com>)
+   sont personnelles. Si une clé a été partagée par erreur (message, capture d'écran…), supprime-la et
+   crées-en une nouvelle.
+2. Ne mets **jamais** ces clés dans un fichier envoyé sur GitHub. Elles vont uniquement dans le fichier
    `.env` (sur ton PC) ou dans les « Environment variables » de l'hébergeur.
 
-> Le ZIP fourni **ne contient pas** le fichier `.env`, justement pour ne pas transporter tes clés.
+> Le projet est fourni **sans** fichier `.env`, justement pour que les clés ne voyagent jamais avec le code.
 
 ---
 
@@ -22,7 +21,10 @@ Les clés API (Gemini, UmmahAPI) ont été écrites en clair dans la conversatio
 
 1. Télécharge `deenpath-projet.zip` sur ce PC.
 2. Copie-le sur l'autre PC (clé USB, Google Drive, e-mail…).
-3. Décompresse-le, par exemple dans `Documents\deenpath` (Windows) ou `~/deenpath` (Mac/Linux).
+3. Décompresse-le dans un dossier **hors de OneDrive**, par exemple `C:\Projets\deenpath` (Windows) ou
+   `~/deenpath` (Mac/Linux). Le Bureau et les Documents de Windows sont souvent synchronisés par OneDrive.
+   OneDrive essaierait alors d'envoyer des dizaines de milliers de petits fichiers (`node_modules`, `.venv`),
+   ce qui ralentit tout et peut bloquer l'installation.
 
 Tu dois voir : `backend/`, `frontend/`, `docs/`, `Dockerfile`, `docker-compose.yml`, `render.yaml`,
 `README.md`, `.env.example`, `.gitignore`.
@@ -62,22 +64,21 @@ node --version
 
 ## Étape 3 — Créer ton fichier `.env`
 
-Dans le dossier du projet, fais une copie de `.env.example` nommée `.env`, puis ouvre-la avec un éditeur
-de texte (Bloc-notes, VS Code…).
+Dans le dossier du projet, fais une copie de `.env.example` et nomme-la `.env`.
+**Ce fichier fonctionne tel quel** pour un essai. Optionnellement, ouvre-le avec un éditeur de texte et :
 
-1. Génère un secret pour les connexions :
+- colle ta clé Gemini après `GEMINI_API_KEY=`. Sans clé, la recherche fonctionne quand même, avec la
+  recherche par mots-clés ;
+- colle ta clé UmmahAPI après `UMMAH_API_KEY=`. C'est facultatif : elle augmente seulement la limite de requêtes.
 
-   ```bash
-   python -c "import secrets; print(secrets.token_urlsafe(48))"
-   ```
+Les autres lignes peuvent rester telles quelles :
 
-   Copie le résultat après `JWT_SECRET_KEY=`.
-2. Mets ta **nouvelle** clé Gemini après `GEMINI_API_KEY=`, et ta clé UmmahAPI après `UMMAH_API_KEY=`.
-3. Pour la base de données, choisis :
-   - **le plus simple (sans installer PostgreSQL)** : remplace la ligne `DATABASE_URL=` par
-     `DATABASE_URL=sqlite+aiosqlite:///./deenpath.db`
-   - **avec Docker** : invente un mot de passe et mets-le dans `POSTGRES_PASSWORD=` (et dans `DATABASE_URL`
-     à la place de `CHANGE_ME`).
+- `DATABASE_URL` : sans Docker, la base est un simple fichier `backend/deenpath.db`, créé automatiquement ;
+- `POSTGRES_PASSWORD` : avec Docker, c'est le mot de passe de la base PostgreSQL que Docker crée sur ton PC.
+  Tu peux garder la valeur proposée, ou écrire n'importe quel mot de passe (lettres et chiffres) : il n'y a
+  aucun compte à créer ailleurs ;
+- `JWT_SECRET_KEY` : vide pour un essai local (un secret temporaire est généré). Pour l'hébergement en
+  ligne, Render en génère un automatiquement.
 
 ---
 
@@ -85,9 +86,20 @@ de texte (Bloc-notes, VS Code…).
 
 ### Option A — avec Docker (une seule commande)
 
-```bash
-docker compose up --build
-```
+1. **Démarre l'application Docker Desktop** (menu Démarrer → « Docker Desktop ») et attends que le bas de
+   sa fenêtre indique **« Engine running »** (point vert). Docker ne fonctionne pas tant que Docker Desktop
+   n'est pas lancé.
+2. Vérifie dans PowerShell : la commande suivante doit afficher une section **Server** sans erreur.
+
+   ```bash
+   docker version
+   ```
+
+3. Lance DeenPath depuis le dossier du projet :
+
+   ```bash
+   docker compose up --build
+   ```
 
 Ouvre <http://localhost:8000>. Pour arrêter : `Ctrl + C`.
 
@@ -275,6 +287,11 @@ Les tests de bout en bout (`npm run test:e2e`) demandent Playwright :
 
 | Symptôme | Solution |
 |---|---|
+| `open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified` | Docker Desktop n'est pas démarré : lance-le et attends « Engine running ». S'il ne démarre pas, voir la ligne suivante, ou utilise l'option B (sans Docker) |
+| Docker Desktop demande WSL ou affiche une erreur au démarrage | PowerShell **en administrateur** : `wsl --install`, puis redémarre le PC. Si l'erreur parle de virtualisation, active-la dans le BIOS (« Intel VT-x » ou « AMD-V / SVM ») |
+| `localhost:8000` affiche `{"error": {"code": "http_error", "message": "Not Found"}}` | Dans `.env`, supprime la ligne `FRONTEND_DIST_DIR=` (ou mets un `#` devant), puis `docker compose up --build --force-recreate` |
+| `POSTGRES_PASSWORD` manquant au lancement de Docker | Le fichier `.env` n'existe pas ou la ligne `POSTGRES_PASSWORD=` est vide (voir étape 3) |
+| Installation très lente ou erreurs de fichiers verrouillés | Le projet est dans OneDrive : déplace-le dans `C:\Projets\deenpath` |
 | `python` n'est pas reconnu | Réinstalle Python en cochant « Add to PATH », ou utilise `py` (Windows) / `python3` (Mac) |
 | `npm` n'est pas reconnu | Réinstalle Node.js, puis ferme et rouvre le terminal |
 | Port 8000 ou 5173 déjà utilisé | Ferme l'autre programme, ou change le port (`--port 8001`) |
