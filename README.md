@@ -7,11 +7,11 @@
 
 DeenPath is a bilingual (Arabic / English) website that helps you find **Quranic verses, supplications (duas)
 and hadith** that fit your situation. You describe what you need in your own words, for example
-*"I am traveling tomorrow, what can I read?"*. DeenPath then shows related texts from documented sources,
+_"I am traveling tomorrow, what can I read?"_. DeenPath then shows related texts from documented sources,
 with their original Arabic, an English translation and their references.
 
-**Try it online:** <https://YOUR-SITE.onrender.com>
-*(The site runs on free hosting. If it has not been used for a while, the first page can take up to a minute to load.)*
+**Try it online:** <https://deenpath.onrender.com/>
+_(The site runs on free hosting. If it has not been used for a while, the first page can take up to a minute to load.)_
 
 ![DeenPath home page](docs/screenshots/home-en.png)
 
@@ -36,12 +36,12 @@ with their original Arabic, an English translation and their references.
 
 Type a question or a situation in the search box. You don't need to know the name of a verse or a dua.
 
-| English | العربية |
-|---|---|
+| English                                                 | العربية                                             |
+| ------------------------------------------------------- | --------------------------------------------------- |
 | I am traveling tomorrow. What supplications can I read? | سأذهب في رحلة غداً، ما الأدعية التي يمكنني قراءتها؟ |
-| I want to learn more about patience in Islam. | أريد معرفة المزيد عن الصبر في الإسلام. |
-| I am looking for Quranic verses about gratitude. | أبحث عن آيات قرآنية تتحدث عن الشكر. |
-| I want to find supplications before sleeping. | أريد معرفة الأدعية قبل النوم. |
+| I want to learn more about patience in Islam.           | أريد معرفة المزيد عن الصبر في الإسلام.              |
+| I am looking for Quranic verses about gratitude.        | أبحث عن آيات قرآنية تتحدث عن الشكر.                 |
+| I want to find supplications before sleeping.           | أريد معرفة الأدعية قبل النوم.                       |
 
 Results are grouped in three tabs: **Quran**, **Duas** and **Hadith**. Each result shows:
 
@@ -99,7 +99,7 @@ reads from right to left. Your choice is remembered. The site works on phones, t
 
 ## Good to know
 
-- **DeenPath is not a fatwa service.** It helps you *find* texts; it does not give religious rulings or
+- **DeenPath is not a fatwa service.** It helps you _find_ texts; it does not give religious rulings or
   personal advice. If you ask whether something is permitted or forbidden, DeenPath reminds you to consult a
   qualified scholar.
 - **The texts come from documented sources**, never from artificial intelligence. Verses, duas and hadith
@@ -109,7 +109,7 @@ reads from right to left. Your choice is remembered. The site works on phones, t
   you so. Results may then be a little less precise.
 - **Translations are in English.** The interface is in Arabic and English. When a source has no
   translation for a text, DeenPath says so rather than inventing one.
-- **Hadith grades** (such as *Sahih*) are shown only when the source provides them.
+- **Hadith grades** (such as _Sahih_) are shown only when the source provides them.
 - **Categories are a navigation aid** chosen for this site, not an official religious classification.
 
 ---
@@ -138,7 +138,7 @@ You can run DeenPath on Windows, macOS or Linux. Choose **one** of the two metho
 - **Or with Git:**
 
   ```bash
-  git clone https://github.com/YOUR-USERNAME/deenpath.git
+  git clone https://github.com/mehdiXai/deenpath.git
   ```
 
 ### Step 2 — Create your settings file
@@ -163,6 +163,7 @@ free Google Gemini key after `GEMINI_API_KEY=`. You can create one at
    ```
 
    The first start takes a few minutes.
+
 4. Open <http://localhost:8000> in your browser.
 
 To stop DeenPath, press `Ctrl + C` in the terminal. To start it again later, run `docker compose up`.
@@ -259,14 +260,14 @@ restart. Put a long random value there to stay logged in.
 
 ## For developers
 
-| Part | Technologies |
-|---|---|
-| Website | React 19, TypeScript, Vite, Tailwind CSS, React Router, i18next (Arabic RTL / English LTR) |
-| Server | Python, FastAPI, Pydantic, SQLAlchemy (async), Alembic, HTTPX |
-| Database | PostgreSQL (SQLite for a quick local run) |
-| Content | UmmahAPI (Quran, duas, hadith, tafsir) |
-| Search assistant | Google Gemini (structured JSON), keyword fallback, explainable ranking |
-| Security | Argon2 password hashing, JWT sessions, rate limiting, strict security headers |
+| Part             | Technologies                                                                               |
+| ---------------- | ------------------------------------------------------------------------------------------ |
+| Website          | React 19, TypeScript, Vite, Tailwind CSS, React Router, i18next (Arabic RTL / English LTR) |
+| Server           | Python, FastAPI, Pydantic, SQLAlchemy (async), Alembic, HTTPX                              |
+| Database         | PostgreSQL (SQLite for a quick local run)                                                  |
+| Content          | UmmahAPI (Quran, duas, hadith, tafsir)                                                     |
+| Search assistant | Google Gemini (structured JSON), keyword fallback, explainable ranking                     |
+| Security         | Argon2 password hashing, JWT sessions, rate limiting, strict security headers              |
 
 ```
 deenpath/
@@ -294,15 +295,15 @@ cd frontend && npm run test:e2e
 
 **Technical documentation**
 
-| Document | Content |
-|---|---|
-| [docs/implementation-plan.md](docs/implementation-plan.md) | Architecture and design decisions |
-| [docs/api-integration.md](docs/api-integration.md) | How UmmahAPI is used, verified endpoints and limits |
-| [docs/ai-integration.md](docs/ai-integration.md) | The AI search assistant, its safeguards and the keyword fallback |
-| [docs/database.md](docs/database.md) | Database schema (entity-relationship diagram) |
-| [docs/testing.md](docs/testing.md) | Testing methodology and results |
-| [docs/security.md](docs/security.md) | Security and privacy measures |
-| [docs/GUIDE-HEBERGEMENT.md](docs/GUIDE-HEBERGEMENT.md) | Step-by-step installation and hosting guide (French) |
+| Document                                                   | Content                                                          |
+| ---------------------------------------------------------- | ---------------------------------------------------------------- |
+| [docs/implementation-plan.md](docs/implementation-plan.md) | Architecture and design decisions                                |
+| [docs/api-integration.md](docs/api-integration.md)         | How UmmahAPI is used, verified endpoints and limits              |
+| [docs/ai-integration.md](docs/ai-integration.md)           | The AI search assistant, its safeguards and the keyword fallback |
+| [docs/database.md](docs/database.md)                       | Database schema (entity-relationship diagram)                    |
+| [docs/testing.md](docs/testing.md)                         | Testing methodology and results                                  |
+| [docs/security.md](docs/security.md)                       | Security and privacy measures                                    |
+| [docs/GUIDE-HEBERGEMENT.md](docs/GUIDE-HEBERGEMENT.md)     | Step-by-step installation and hosting guide (French)             |
 
 ---
 
