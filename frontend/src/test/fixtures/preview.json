@@ -1,0 +1,383 @@
+{
+ "_note": "Real UmmahAPI responses captured 2026-11-29, normalized. Preview only (Phase 2).",
+ "daily": {
+  "quran": {
+   "type": "quran",
+   "id": "40:58",
+   "verse_key": "40:58",
+   "surah": {
+    "number": 40,
+    "name_en": "Ghafir",
+    "name_ar": "غافر",
+    "name_translation": "The Forgiver"
+   },
+   "ayah": 58,
+   "arabic": "وَمَا يَسْتَوِى ٱلْأَعْمَىٰ وَٱلْبَصِيرُ وَٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ وَلَا ٱلْمُسِىٓءُ ۚ قَلِيلًا مَّا تَتَذَكَّرُونَ",
+   "transliteration": "Wama yastawee al-aAAma walbaseeruwallatheena amanoo waAAamiloo assalihatiwala almusee-o qaleelan ma tatathakkaroon",
+   "translation": "And not equal are the blind and the seeing, nor are those who believe and do righteous deeds and the evildoer. Little do you remember.",
+   "translation_source": "Saheeh International",
+   "audio_url": "https://everyayah.com/data/Alafasy_128kbps/040058.mp3",
+   "reference": "Ghafir 40:58",
+   "source": {
+    "provider": "UmmahAPI",
+    "name": "Tanzil.net / quran.com",
+    "attribution": "Quran text from Tanzil.net (CC BY 3.0). Translations via quran.com.",
+    "url": null
+   }
+  },
+  "dua": {
+   "type": "dua",
+   "id": "5",
+   "title": "Evening Protection",
+   "category": {
+    "id": "evening",
+    "name": "Evening Adhkar"
+   },
+   "arabic": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+   "transliteration": "A'udhu bikalimatillahit-tammati min sharri ma khalaq",
+   "translation": "I seek refuge in the perfect words of Allah from the evil of what He has created.",
+   "source_text": "Sahih Muslim 4:2081",
+   "reference": "Sahih Muslim 2709",
+   "repeat": 3,
+   "authenticity_note": null,
+   "audio_url": null,
+   "source": {
+    "provider": "UmmahAPI",
+    "name": "UmmahAPI Duas",
+    "attribution": null,
+    "url": null
+   }
+  },
+  "hadith": {
+   "type": "hadith",
+   "id": "dehlawi-40",
+   "collection": {
+    "key": "dehlawi",
+    "name": "Shah Waliullah's 40 Hadith",
+    "name_ar": "الأربعون لولي الله الدهلوي"
+   },
+   "number": 40,
+   "arabic": "الْمَجَالِسُ بِالْاَمَانَةِ",
+   "english": "Meetings are under trust",
+   "grade": null,
+   "reference": "Shah Waliullah's 40 Hadith 40",
+   "source": {
+    "provider": "UmmahAPI",
+    "name": "Shah Waliullah's 40 Hadith",
+    "attribution": "fawazahmed0/hadith-api (via jsDelivr CDN)",
+    "url": null
+   }
+  }
+ },
+ "featured": [
+  {
+   "type": "quran",
+   "id": "2:255",
+   "verse_key": "2:255",
+   "surah": {
+    "number": 2,
+    "name_en": "Al-Baqarah",
+    "name_ar": "البقرة",
+    "name_translation": "The Cow"
+   },
+   "ayah": 255,
+   "arabic": "ٱللَّهُ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُۥ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ",
+   "transliteration": "Allahu la ilaha illahuwa alhayyu alqayyoomu la ta/khuthuhusinatun wala nawmun lahu ma fee assamawatiwama fee al-ardi man tha allatheeyashfaAAu AAindahu illa bi-ithnihi yaAAlamu mabayna aydeehim wama khalfahum wala yuheetoonabishay-in min AAilmihi illa bima shaawasiAAa kursiyyuhu assamawati wal-ardawala yaooduhu hifthuhumawahuwa alAAaliyyu alAAatheem",
+   "translation": "Allāh - there is no deity except Him, the Ever-Living, the Self-Sustaining. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursī extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great.",
+   "translation_source": "Saheeh International",
+   "audio_url": "https://everyayah.com/data/Alafasy_128kbps/002255.mp3",
+   "reference": "Al-Baqarah 2:255",
+   "source": {
+    "provider": "UmmahAPI",
+    "name": "Tanzil.net / quran.com",
+    "attribution": "Quran text from Tanzil.net (CC BY 3.0). Translations via quran.com.",
+    "url": null
+   }
+  },
+  {
+   "type": "dua",
+   "id": "19",
+   "title": "Travel Dua",
+   "category": {
+    "id": "travel",
+    "name": "Travel"
+   },
+   "arabic": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ",
+   "transliteration": "Subhanal-ladhi sakh-khara lana hadha wa ma kunna lahu muqrinin wa inna ila Rabbina lamunqalibun",
+   "translation": "Glory to Him who has subjected this to us, and we could never have it by our efforts, and verily to our Lord we shall return.",
+   "source_text": "Quran 43:13-14, Sahih Muslim 2:978",
+   "reference": "Quran 43:13-14, Sahih Muslim 1342",
+   "repeat": 1,
+   "authenticity_note": null,
+   "audio_url": null,
+   "source": {
+    "provider": "UmmahAPI",
+    "name": "UmmahAPI Duas",
+    "attribution": null,
+    "url": null
+   }
+  },
+  {
+   "type": "hadith",
+   "id": "nawawi-1",
+   "collection": {
+    "key": "nawawi",
+    "name": "Nawawi's 40 Hadith",
+    "name_ar": "الأربعون النووية"
+   },
+   "number": 1,
+   "arabic": "عَنْ أَمِيرِ الْمُؤْمِنِينَ أَبِي حَفْصٍ عُمَرَ بْنِ الْخَطَّابِ رَضِيَ اللهُ عَنْهُ قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ: \" إنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إلَى اللَّهِ وَرَسُولِهِ، وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوْ امْرَأَةٍ يَنْكِحُهَا فَهِجْرَتُهُ إلَى مَا هَاجَرَ إلَيْهِ\". رَوَاهُ إِمَامَا الْمُحَدِّثِينَ أَبُو عَبْدِ اللهِ مُحَمَّدُ بنُ إِسْمَاعِيل بن إِبْرَاهِيم بن الْمُغِيرَة بن بَرْدِزبَه الْبُخَارِيُّ الْجُعْفِيُّ [رقم:1]، وَأَبُو الْحُسَيْنِ مُسْلِمٌ بنُ الْحَجَّاج بن مُسْلِم الْقُشَيْرِيُّ النَّيْسَابُورِيُّ [رقم:1907] رَضِيَ اللهُ عَنْهُمَا فِي \"صَحِيحَيْهِمَا\" اللذَينِ هُمَا أَصَحُّ الْكُتُبِ الْمُصَنَّفَةِ",
+   "english": "It is narrated on the authority of Amirul Mu'minin, Abu Hafs 'Umar bin al-Khattab (ra) who said: I heard the Messenger of Allah (ﷺ) say: \"Actions are (judged) by motives (niyyah), so each man will have what he intended. Thus, he whose migration (hijrah) was to Allah and His Messenger, his migration is to Allah and His Messenger; but he whose migration was for some worldly thing he might gain, or for a wife he might marry, his migration is to that for which he migrated.\" [Bukhari & Muslim]",
+   "grade": null,
+   "reference": "Nawawi's 40 Hadith 1",
+   "source": {
+    "provider": "UmmahAPI",
+    "name": "Nawawi's 40 Hadith",
+    "attribution": "fawazahmed0/hadith-api (via jsDelivr CDN)",
+    "url": null
+   }
+  }
+ ],
+ "search": {
+  "query": "patience",
+  "quran": [
+   {
+    "type": "quran",
+    "id": "2:45",
+    "verse_key": "2:45",
+    "surah": {
+     "number": 2,
+     "name_en": "Al-Baqarah",
+     "name_ar": "البقرة",
+     "name_translation": "The Cow"
+    },
+    "ayah": 45,
+    "arabic": "وَٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ ۚ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى ٱلْخَـٰشِعِينَ",
+    "transliteration": "WastaAAeenoo bissabriwassalati wa-innaha lakabeeratunilla AAala alkhashiAAeen",
+    "translation": "And seek help through patience and prayer; and indeed, it is difficult except for the humbly submissive [to Allāh]",
+    "translation_source": "Saheeh International",
+    "audio_url": null,
+    "reference": "Al-Baqarah 2:45",
+    "source": {
+     "provider": "UmmahAPI",
+     "name": "Tanzil.net / quran.com",
+     "attribution": "Quran text from Tanzil.net (CC BY 3.0). Translations via quran.com.",
+     "url": null
+    }
+   },
+   {
+    "type": "quran",
+    "id": "2:153",
+    "verse_key": "2:153",
+    "surah": {
+     "number": 2,
+     "name_en": "Al-Baqarah",
+     "name_ar": "البقرة",
+     "name_translation": "The Cow"
+    },
+    "ayah": 153,
+    "arabic": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ ۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّـٰبِرِينَ",
+    "transliteration": "Ya ayyuha allatheena amanooistaAAeenoo bissabri wassalatiinna Allaha maAAa assabireen",
+    "translation": "O you who have believed, seek help through patience and prayer. Indeed, Allāh is with the patient.",
+    "translation_source": "Saheeh International",
+    "audio_url": null,
+    "reference": "Al-Baqarah 2:153",
+    "source": {
+     "provider": "UmmahAPI",
+     "name": "Tanzil.net / quran.com",
+     "attribution": "Quran text from Tanzil.net (CC BY 3.0). Translations via quran.com.",
+     "url": null
+    }
+   },
+   {
+    "type": "quran",
+    "id": "2:250",
+    "verse_key": "2:250",
+    "surah": {
+     "number": 2,
+     "name_en": "Al-Baqarah",
+     "name_ar": "البقرة",
+     "name_translation": "The Cow"
+    },
+    "ayah": 250,
+    "arabic": "وَلَمَّا بَرَزُوا۟ لِجَالُوتَ وَجُنُودِهِۦ قَالُوا۟ رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًا وَثَبِّتْ أَقْدَامَنَا وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَـٰفِرِينَ",
+    "transliteration": "Walamma barazoo lijalootawajunoodihi qaloo rabbana afrigh AAalayna sabranwathabbit aqdamana wansurnaAAala alqawmi alkafireen",
+    "translation": "And when they went forth to [face] Goliath and his soldiers, they said, \"Our Lord, pour upon us patience and plant firmly our feet and give us victory over the disbelieving people.\"",
+    "translation_source": "Saheeh International",
+    "audio_url": null,
+    "reference": "Al-Baqarah 2:250",
+    "source": {
+     "provider": "UmmahAPI",
+     "name": "Tanzil.net / quran.com",
+     "attribution": "Quran text from Tanzil.net (CC BY 3.0). Translations via quran.com.",
+     "url": null
+    }
+   },
+   {
+    "type": "quran",
+    "id": "7:126",
+    "verse_key": "7:126",
+    "surah": {
+     "number": 7,
+     "name_en": "Al-A'raf",
+     "name_ar": "الأعراف",
+     "name_translation": "The Heights"
+    },
+    "ayah": 126,
+    "arabic": "وَمَا تَنقِمُ مِنَّآ إِلَّآ أَنْ ءَامَنَّا بِـَٔايَـٰتِ رَبِّنَا لَمَّا جَآءَتْنَا ۚ رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًا وَتَوَفَّنَا مُسْلِمِينَ",
+    "transliteration": "Wama tanqimu minna illaan amanna bi-ayati rabbinalamma jaatna rabbana afrigh AAalaynasabran watawaffana muslimeen",
+    "translation": "And you do not resent us except because we believed in the signs of our Lord when they came to us. Our Lord, pour upon us patience and let us die as Muslims [in submission to You].\"",
+    "translation_source": "Saheeh International",
+    "audio_url": null,
+    "reference": "Al-A'raf 7:126",
+    "source": {
+     "provider": "UmmahAPI",
+     "name": "Tanzil.net / quran.com",
+     "attribution": "Quran text from Tanzil.net (CC BY 3.0). Translations via quran.com.",
+     "url": null
+    }
+   },
+   {
+    "type": "quran",
+    "id": "12:18",
+    "verse_key": "12:18",
+    "surah": {
+     "number": 12,
+     "name_en": "Yusuf",
+     "name_ar": "يوسف",
+     "name_translation": "Joseph"
+    },
+    "ayah": 18,
+    "arabic": "وَجَآءُو عَلَىٰ قَمِيصِهِۦ بِدَمٍ كَذِبٍ ۚ قَالَ بَلْ سَوَّلَتْ لَكُمْ أَنفُسُكُمْ أَمْرًا ۖ فَصَبْرٌ جَمِيلٌ ۖ وَٱللَّهُ ٱلْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ",
+    "transliteration": "Wajaoo AAala qameesihibidamin kathibin qala bal sawwalat lakum anfusukumamran fasabrun jameelun wallahu almustaAAanuAAala ma tasifoon",
+    "translation": "And they brought upon his shirt false blood. [Jacob] said, \"Rather, your souls have enticed you to something, so patience is most fitting. And Allāh is the one sought for help against that which you describe.\"",
+    "translation_source": "Saheeh International",
+    "audio_url": null,
+    "reference": "Yusuf 12:18",
+    "source": {
+     "provider": "UmmahAPI",
+     "name": "Tanzil.net / quran.com",
+     "attribution": "Quran text from Tanzil.net (CC BY 3.0). Translations via quran.com.",
+     "url": null
+    }
+   },
+   {
+    "type": "quran",
+    "id": "12:83",
+    "verse_key": "12:83",
+    "surah": {
+     "number": 12,
+     "name_en": "Yusuf",
+     "name_ar": "يوسف",
+     "name_translation": "Joseph"
+    },
+    "ayah": 83,
+    "arabic": "قَالَ بَلْ سَوَّلَتْ لَكُمْ أَنفُسُكُمْ أَمْرًا ۖ فَصَبْرٌ جَمِيلٌ ۖ عَسَى ٱللَّهُ أَن يَأْتِيَنِى بِهِمْ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْعَلِيمُ ٱلْحَكِيمُ",
+    "transliteration": "Qala bal sawwalat lakum anfusukumamran fasabrun jameelun AAasa Allahu anya/tiyanee bihim jameeAAan innahu huwa alAAaleemu alhakeem",
+    "translation": "[Jacob] said, \"Rather, your souls have enticed you to something, so patience is most fitting. Perhaps Allāh will bring them to me all together. Indeed, it is He who is the Knowing, the Wise.\"",
+    "translation_source": "Saheeh International",
+    "audio_url": null,
+    "reference": "Yusuf 12:83",
+    "source": {
+     "provider": "UmmahAPI",
+     "name": "Tanzil.net / quran.com",
+     "attribution": "Quran text from Tanzil.net (CC BY 3.0). Translations via quran.com.",
+     "url": null
+    }
+   }
+  ],
+  "dua": [
+   {
+    "type": "dua",
+    "id": "110",
+    "title": "Dua for Patience in Grief",
+    "category": {
+     "id": "grief",
+     "name": null
+    },
+    "arabic": "اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَعْقِبْنِي خَيْرًا مِنْهَا",
+    "transliteration": "Allahumma'-jurni fi musibati wa a'qibni khayran minha",
+    "translation": "O Allah, reward me for my affliction and compensate me with something better than it.",
+    "source_text": "Al-Muwatta' (Malik)",
+    "reference": null,
+    "repeat": 1,
+    "authenticity_note": null,
+    "audio_url": null,
+    "source": {
+     "provider": "UmmahAPI",
+     "name": "UmmahAPI Duas",
+     "attribution": null,
+     "url": null
+    }
+   }
+  ],
+  "hadith": [
+   {
+    "type": "hadith",
+    "id": "nawawi-19",
+    "collection": {
+     "key": "nawawi",
+     "name": "Nawawi's 40 Hadith",
+     "name_ar": "الأربعون النووية"
+    },
+    "number": 19,
+    "arabic": "عَنْ عَبْدِ اللَّهِ بْنِ عَبَّاسٍ رَضِيَ اللَّهُ عَنْهُمَا قَالَ: \"كُنْت خَلْفَ رَسُولِ اللَّهِ صلى الله عليه و سلم يَوْمًا، فَقَالَ: يَا غُلَامِ! إنِّي أُعَلِّمُك كَلِمَاتٍ: احْفَظْ اللَّهَ يَحْفَظْك، احْفَظْ اللَّهَ تَجِدْهُ تُجَاهَك، إذَا سَأَلْت فَاسْأَلْ اللَّهَ، وَإِذَا اسْتَعَنْت فَاسْتَعِنْ بِاَللَّهِ، وَاعْلَمْ أَنَّ الْأُمَّةَ لَوْ اجْتَمَعَتْ عَلَى أَنْ يَنْفَعُوك بِشَيْءٍ لَمْ يَنْفَعُوك إلَّا بِشَيْءٍ قَدْ كَتَبَهُ اللَّهُ لَك، وَإِنْ اجْتَمَعُوا عَلَى أَنْ يَضُرُّوك بِشَيْءٍ لَمْ يَضُرُّوك إلَّا بِشَيْءٍ قَدْ كَتَبَهُ اللَّهُ عَلَيْك؛ رُفِعَتْ الْأَقْلَامُ، وَجَفَّتْ الصُّحُفُ\" . رَوَاهُ التِّرْمِذِيُّ [رقم:2516] وَقَالَ: حَدِيثٌ حَسَنٌ صَحِيحٌ. وَفِي رِوَايَةِ غَيْرِ التِّرْمِذِيِّ: \"احْفَظْ اللَّهَ تَجِدْهُ أمامك، تَعَرَّفْ إلَى اللَّهِ فِي الرَّخَاءِ يَعْرِفُك فِي الشِّدَّةِ، وَاعْلَمْ أَنَّ مَا أَخْطَأَك لَمْ يَكُنْ لِيُصِيبَك، وَمَا أَصَابَك لَمْ يَكُنْ لِيُخْطِئَك، وَاعْلَمْ أَنَّ النَّصْرَ مَعَ الصَّبْرِ، وَأَنْ الْفَرَجَ مَعَ الْكَرْبِ، وَأَنَّ مَعَ الْعُسْرِ يُسْرًا",
+    "english": "On the authority of Abu Abbas Abdullah bin Abbas (may Allah be pleased with him) who said: One day I was behind the Prophet (peace and blessings of Allah be upon him) [riding on the same mount] and he said, “O young man, I shall teach you some words [of advice]: Be mindful of Allah and Allah will protect you. Be mindful of Allah and you will find Him in front of you. If you ask, then ask Allah [alone]; and if you seek help, then seek help from Allah [alone]. And know that if the nation were to gather together to benefit you with anything, they would not benefit you except with what Allah had already prescribed for you. And if they were to gather together to harm you with anything, they would not harm you except with what Allah had already prescribed against you. The pens have been lifted and the pages have dried.” It was related by at-Tirmidhi, who said it was a good and sound hadeeth. Another narration, other than that of Tirmidhi, reads: Be mindful of Allah, and you will find Him in front of you. Recognize and acknowledge Allah in times of ease and prosperity, and He will remember you in times of adversity. And know that what has passed you by [and you have failed to attain] was not going to befall you, and what has befallen you was not going to pass you by. And know that victory comes with patience, relief with affliction, and hardship with ease",
+    "grade": null,
+    "reference": "Nawawi's 40 Hadith 19",
+    "source": {
+     "provider": "UmmahAPI",
+     "name": "Nawawi's 40 Hadith",
+     "attribution": "fawazahmed0/hadith-api (via jsDelivr CDN)",
+     "url": null
+    }
+   },
+   {
+    "type": "hadith",
+    "id": "nawawi-23",
+    "collection": {
+     "key": "nawawi",
+     "name": "Nawawi's 40 Hadith",
+     "name_ar": "الأربعون النووية"
+    },
+    "number": 23,
+    "arabic": "عَنْ أَبِي مَالِكٍ الْحَارِثِ بْنِ عَاصِمٍ الْأَشْعَرِيِّ رَضِيَ اللهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللَّهِ صلى الله عليه و سلم الطَّهُورُ شَطْرُ الْإِيمَانِ، وَالْحَمْدُ لِلَّهِ تَمْلَأُ الْمِيزَانَ، وَسُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ تَمْلَآنِ -أَوْ: تَمْلَأُ- مَا بَيْنَ السَّمَاءِ وَالْأَرْضِ، وَالصَّلَاةُ نُورٌ، وَالصَّدَقَةُ بُرْهَانٌ، وَالصَّبْرُ ضِيَاءٌ، وَالْقُرْآنُ حُجَّةٌ لَك أَوْ عَلَيْك، كُلُّ النَّاسِ يَغْدُو، فَبَائِعٌ نَفْسَهُ فَمُعْتِقُهَا أَوْ مُوبِقُهَا . [رَوَاهُ مُسْلِمٌ]",
+    "english": "On the authority of Abu Malik al-Harith bin Asim al-Asharee (may Allah be pleased with him) who said: The Messenger of Allah (peace and blessings of Allah be upon him) said, “Purity is half of iman (faith). ‘Al-hamdu lillah (praise be to Allah)’ fills the scales, and ‘subhan-Allah (how far is Allah from every imperfection) and ‘Al-hamdulillah (praise be to Allah)’ fill that which is between heaven and earth. And the salah (prayer) is a light, and charity is a proof, and patience is illumination, and the Qur’an is a proof either for you or against you. Every person starts his day as a vendor of his soul, either freeing it or causing its ruin.” [Muslim]",
+    "grade": null,
+    "reference": "Nawawi's 40 Hadith 23",
+    "source": {
+     "provider": "UmmahAPI",
+     "name": "Nawawi's 40 Hadith",
+     "attribution": "fawazahmed0/hadith-api (via jsDelivr CDN)",
+     "url": null
+    }
+   }
+  ]
+ },
+ "extra": [
+  {
+   "type": "quran",
+   "id": "2:153",
+   "verse_key": "2:153",
+   "surah": {
+    "number": 2,
+    "name_en": "Al-Baqarah",
+    "name_ar": "البقرة",
+    "name_translation": "The Cow"
+   },
+   "ayah": 153,
+   "arabic": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ ۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّـٰبِرِينَ",
+   "transliteration": "Ya ayyuha allatheena amanooistaAAeenoo bissabri wassalatiinna Allaha maAAa assabireen",
+   "translation": "O you who have believed, seek help through patience and prayer. Indeed, Allāh is with the patient.",
+   "translation_source": "Saheeh International",
+   "audio_url": "https://everyayah.com/data/Alafasy_128kbps/002153.mp3",
+   "reference": "Al-Baqarah 2:153",
+   "source": {
+    "provider": "UmmahAPI",
+    "name": "Tanzil.net / quran.com",
+    "attribution": "Quran text from Tanzil.net (CC BY 3.0). Translations via quran.com.",
+    "url": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+[tool.ruff]
+line-length = 130
+target-version = "py312"
+extend-exclude = ["alembic/versions"]
+
+[tool.ruff.lint]
+# pyflakes, pycodestyle, bugbear, imports, pyupgrade, bandit-style security, simplify
+select = ["F", "E", "W", "B", "I", "UP", "S", "SIM"]
+ignore = [
+    "B008",   # FastAPI's Depends()/Path() in defaults is the framework's idiom
+    "S101",   # assert is fine in tests
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S105", "S106"]  # test passwords
+"scripts/*" = ["S"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["app", "tests"]
+
+[tool.coverage.run]
+source = ["app"]
+concurrency = ["greenlet", "thread"]
+omit = ["app/database/seed/__main__.py"]
+
+[tool.coverage.report]
+skip_covered = true
+show_missing = true

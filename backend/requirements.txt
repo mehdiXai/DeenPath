@@ -1,0 +1,18 @@
+# Web framework
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30
+# Validation & settings
+pydantic>=2.7,<3.0
+pydantic-settings>=2.3
+email-validator>=2.1
+# Database
+sqlalchemy[asyncio]>=2.0.30,<3.0
+alembic>=1.13
+psycopg[binary]>=3.2        # PostgreSQL driver (sync + async)
+aiosqlite>=0.20             # optional SQLite for local development / tests
+# External HTTP (UmmahAPI, Gemini)
+httpx>=0.27
+# Auth & security
+pyjwt>=2.8
+argon2-cffi>=23.1
+slowapi>=0.1.9              # rate limiting

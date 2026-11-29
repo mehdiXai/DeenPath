@@ -1,0 +1,399 @@
+{
+  "app": {
+    "name": "DeenPath",
+    "tagline": "Context-Based Islamic Resource Discovery"
+  },
+  "nav": {
+    "home": "Home",
+    "categories": "Categories",
+    "about": "About",
+    "login": "Log in",
+    "register": "Sign up",
+    "language": "Language",
+    "switchTo": "العربية",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "main": "Main navigation",
+    "favorites": "Favorites",
+    "collections": "Collections",
+    "history": "Search history",
+    "profile": "Profile",
+    "logout": "Log out"
+  },
+  "home": {
+    "headline": "Find the right Islamic resources for your everyday life.",
+    "description": "Describe your situation and discover relevant Quranic verses, supplications, and Hadith references.",
+    "tryExamples": "Try an example",
+    "howTitle": "How DeenPath works",
+    "how": [
+      {
+        "title": "Describe your situation",
+        "text": "Write in Arabic or English, in your own words — no exact titles or references needed."
+      },
+      {
+        "title": "We understand the request",
+        "text": "Your words are turned into topics and search keywords. The AI never writes religious text."
+      },
+      {
+        "title": "Discover documented sources",
+        "text": "Verses, duas and hadith come from documented sources, with their references."
+      }
+    ],
+    "categoriesTitle": "Explore by topic",
+    "categoriesSubtitle": "Browse discovery categories to find resources faster.",
+    "viewAllCategories": "View all categories",
+    "dailyTitle": "Daily discovery",
+    "dailySubtitle": "A verse, a supplication and a hadith to reflect on today.",
+    "featuredTitle": "Featured resources",
+    "featuredSubtitle": "Well-known resources many people look for.",
+    "dailyDate": "Selected for {{date}} (UTC)"
+  },
+  "search": {
+    "label": "Describe what you are looking for",
+    "placeholder": "e.g. I am traveling tomorrow. What supplications can I read?",
+    "submit": "Search",
+    "tooShort": "Please write at least 2 characters.",
+    "tooLong": "Please keep your request under 300 characters.",
+    "examples": [
+      "I am traveling tomorrow. What supplications can I read?",
+      "I want to learn more about patience in Islam.",
+      "I am looking for Quranic verses about gratitude.",
+      "I want to find supplications before sleeping.",
+      "I want to learn about kindness towards parents."
+    ]
+  },
+  "results": {
+    "title": "Results",
+    "for": "Results for",
+    "newSearch": "Refine your search",
+    "tabs": {
+      "quran": "Quran",
+      "dua": "Duas",
+      "hadith": "Hadith"
+    },
+    "sortedBy": "Sorted by relevance",
+    "count_one": "{{count}} result",
+    "count_other": "{{count}} results",
+    "emptyTitle": "No matching resources found",
+    "emptyText": "No {{type}} results matched this request. Try different words or browse the categories.",
+    "noQueryTitle": "Start with a question",
+    "noQueryText": "Describe your situation in the search box to discover related resources.",
+    "interpretedAs": "Understood as",
+    "searchedFor": "Searched for",
+    "viaAi": "AI interpretation",
+    "viaKeywords": "Keyword search",
+    "loadMore": "Show more results ({{count}} more)",
+    "typeUnavailable": "These results could not be loaded right now.",
+    "rateLimited": "You are searching very quickly. Please wait a minute and try again.",
+    "keywordsNote": "Religious texts come from UmmahAPI; the interpretation only chose these search terms."
+  },
+  "resource": {
+    "types": {
+      "quran": "Quran",
+      "dua": "Dua",
+      "hadith": "Hadith"
+    },
+    "surah": "Surah",
+    "ayah": "Ayah",
+    "translation": "Translation",
+    "englishTranslation": "English translation",
+    "transliteration": "Transliteration",
+    "translationSource": "Translation: {{source}}",
+    "translationUnavailable": "An English translation is not available from the source for this resource.",
+    "arabicUnavailable": "The original Arabic text is not provided by the source for this resource.",
+    "reference": "Reference",
+    "source": "Source",
+    "category": "Category",
+    "collection": "Collection",
+    "hadithNumber": "Hadith number",
+    "grade": "Grade (as provided by the source)",
+    "repeat": "Repeat",
+    "repeatTimes_one": "Recite {{count}} time",
+    "repeatTimes_other": "Recite {{count}} times",
+    "note": "Note from the source",
+    "details": "View details",
+    "showMore": "Show more",
+    "showLess": "Show less",
+    "copy": "Copy text",
+    "copied": "Text copied",
+    "share": "Share",
+    "linkCopied": "Link copied",
+    "favorite": "Save to favorites",
+    "favoriteLogin": "Log in to save resources to your favorites.",
+    "audio": {
+      "play": "Play recitation",
+      "pause": "Pause recitation",
+      "error": "Audio could not be loaded."
+    },
+    "attribution": "Attribution",
+    "providedBy": "Provided by {{provider}}",
+    "notFoundTitle": "Resource not found",
+    "notFoundText": "This resource could not be found. Please check the reference and try again.",
+    "back": "Back"
+  },
+  "categories": {
+    "title": "Categories",
+    "subtitle": "Discovery topics to help you find related resources.",
+    "disclaimer": "These categories are a navigation aid created by DeenPath. They are not an official religious classification.",
+    "resourceTypes": "Resource types",
+    "keywords": "Related keywords",
+    "explore": "Explore",
+    "searchTopic": "Search this topic",
+    "suggested": "Suggested searches",
+    "backToAll": "All categories",
+    "notFoundTitle": "Category not found",
+    "notFoundText": "This category does not exist or is no longer available.",
+    "resourcesTitle": "Resources on this topic",
+    "resourcesNote": "Found by searching the content provider with this category's keywords. Results are not a religious classification.",
+    "typeUnavailable": "This resource type could not be loaded right now."
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "loginSubtitle": "Log in to access your favorites and search history.",
+    "registerTitle": "Create your account",
+    "registerSubtitle": "An account lets you save resources and revisit your searches. Searching is free without one.",
+    "username": "Username",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "loginSubmit": "Log in",
+    "registerSubmit": "Create account",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?",
+    "favoriteReason": "Log in to save resources to your favorites.",
+    "errors": {
+      "required": "This field is required.",
+      "email": "Please enter a valid email address.",
+      "username": "3–30 characters: letters, numbers, dots, dashes or underscores.",
+      "passwordLength": "Use at least 8 characters.",
+      "passwordStrength": "Include at least one letter and one number.",
+      "passwordMatch": "Passwords do not match."
+    },
+    "privacyNote": "We store only what is needed for your account. See our"
+  },
+  "states": {
+    "loading": "Loading…",
+    "errorTitle": "Something went wrong",
+    "errorText": "We could not load this content right now. Please check your connection and try again.",
+    "retry": "Try again"
+  },
+  "footer": {
+    "about": "About",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "disclaimer": "DeenPath is a resource discovery tool, not a source of religious rulings.",
+    "attribution": "Content served by UmmahAPI · Quran text: Tanzil.net (CC BY 3.0) · Translations: quran.com · Hadith: fawazahmed0/hadith-api"
+  },
+  "pages": {
+    "about": {
+      "title": "About DeenPath",
+      "sections": [
+        {
+          "h": "What is DeenPath?",
+          "p": "DeenPath helps you discover Islamic resources — Quranic verses, supplications (duas) and hadith — by describing your situation in your own words, in Arabic or English."
+        },
+        {
+          "h": "Why it exists",
+          "p": "Many people know what they need (comfort during hardship, a supplication for travel) but not the exact name of a verse, dua or hadith. DeenPath bridges that gap by turning everyday language into search topics."
+        },
+        {
+          "h": "Where the content comes from",
+          "p": "All religious texts are retrieved from UmmahAPI, which serves Quran text from Tanzil.net, translations from quran.com, and hadith from public hadith datasets. References and grades are shown only when the source provides them."
+        },
+        {
+          "h": "What the AI does — and does not do",
+          "p": "An AI model only interprets your request into keywords and topics. It never writes, edits or translates Quranic verses, hadith or supplications, and it does not issue religious rulings."
+        },
+        {
+          "h": "Not a fatwa service",
+          "p": "DeenPath is an educational discovery tool. For religious rulings or personal guidance, please consult a qualified scholar."
+        },
+        {
+          "h": "An academic project",
+          "p": "DeenPath is developed as a university software engineering project."
+        }
+      ]
+    },
+    "contact": {
+      "title": "Contact",
+      "intro": "DeenPath is a university software engineering project.",
+      "emailLabel": "You can reach the project team at:",
+      "noEmail": "Contact details for the project team will be published with the final release.",
+      "contentTitle": "Reporting a content issue",
+      "contentText": "DeenPath does not host religious texts; it displays them from UmmahAPI. If you find an error in a text, translation or reference, please also report it to the source.",
+      "sourceLink": "Visit UmmahAPI"
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "updated": "Last updated: November 2026",
+      "sections": [
+        {
+          "h": "Searching without an account",
+          "p": "You can search without creating an account. Searches made without an account are not saved to your profile. Your network address may be used briefly to limit abuse (rate limiting) and is not stored for other purposes."
+        },
+        {
+          "h": "What we store if you create an account",
+          "p": "Your username, email address, a securely hashed password (never the password itself), your preferred language, the resources you save as favorites or in collections (their references only — texts are loaded from the source), and, if you leave it switched on, your recent search history (at most 200 entries). You can delete individual searches, clear your history, or switch history off in your profile at any time."
+        },
+        {
+          "h": "AI interpretation",
+          "p": "To understand a request, the text of your search is sent to Google's Gemini API from our server. Your name, email and account details are never included. If the AI service is unavailable, a simple keyword search is used instead."
+        },
+        {
+          "h": "Islamic content provider",
+          "p": "Search keywords and resource identifiers are sent to UmmahAPI to retrieve content. No personal information is sent."
+        },
+        {
+          "h": "Stored in your browser",
+          "p": "Your language preference and, when signed in, a sign-in token are stored in your browser so you stay signed in. We do not use advertising or tracking cookies."
+        },
+        {
+          "h": "Your choices",
+          "p": "You can clear your search history, switch it off, remove favorites and collections, and permanently delete your account and all its data from your profile page. For other requests, see the Contact page."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms of Use",
+      "updated": "Last updated: November 2026",
+      "sections": [
+        {
+          "h": "Educational purpose",
+          "p": "DeenPath is provided for education and resource discovery. It is not a religious authority and does not provide fatwas, rulings or personal religious advice."
+        },
+        {
+          "h": "Content and sources",
+          "p": "Religious texts, translations and references are provided by third-party sources through UmmahAPI and remain subject to their own licenses and attribution requirements. DeenPath does not alter them."
+        },
+        {
+          "h": "Accuracy",
+          "p": "We aim to show sources faithfully, but we cannot guarantee that third-party data is free of errors. Verify important matters with qualified scholars and original references."
+        },
+        {
+          "h": "Acceptable use",
+          "p": "Do not misuse the service, attempt to disrupt it, or use automated tools to send excessive requests."
+        },
+        {
+          "h": "Accounts",
+          "p": "You are responsible for keeping your password confidential. Accounts may be suspended in case of abuse."
+        }
+      ]
+    },
+    "notFound": {
+      "title": "Page not found",
+      "text": "The page you are looking for does not exist.",
+      "home": "Go to the home page"
+    }
+  },
+  "detail": {
+    "prevAyah": "Previous ayah",
+    "nextAyah": "Next ayah",
+    "prevHadith": "Previous hadith",
+    "nextHadith": "Next hadith",
+    "related": {
+      "adjacent_verses": "Surrounding verses",
+      "same_category": "More supplications in this category",
+      "same_collection": "Nearby hadith in this collection"
+    },
+    "tafsirTitle": "Tafsir (commentary)",
+    "tafsirChoose": "Choose a tafsir",
+    "tafsirBy": "Author: {{author}}",
+    "tafsirLanguage": {
+      "english": "English",
+      "arabic": "Arabic"
+    },
+    "tafsirNote": "Tafsir is shown for educational reference exactly as provided by the source. For religious guidance, consult a qualified scholar.",
+    "tafsirUnavailable": "No tafsir is available for this verse from the selected source."
+  },
+  "notices": {
+    "ai_unavailable": "Advanced interpretation is temporarily unavailable, so DeenPath used a simple keyword search. Results may be less precise.",
+    "requires_scholar": {
+      "title": "DeenPath does not issue religious rulings",
+      "text": "Questions about what is permitted or forbidden need a qualified scholar. Any resources below are shown for learning only — they are not an answer or a ruling."
+    },
+    "needs_clarification": {
+      "title": "Could you describe it a little differently?",
+      "text": "We could not turn this request into a search. Try naming a situation or topic — for example travel, patience or sleep."
+    }
+  },
+  "match": {
+    "label": "Why suggested",
+    "category": "Matching category",
+    "topic": "Matching topic",
+    "keyword": "Matching keyword",
+    "synonym": "Related keyword"
+  },
+  "common": {
+    "yes": "Yes",
+    "cancel": "Cancel",
+    "remove": "Remove"
+  },
+  "errors": {
+    "invalid_credentials": "Incorrect email or password.",
+    "username_taken": "This username is already taken.",
+    "email_taken": "An account with this email already exists.",
+    "account_exists": "An account with these details already exists.",
+    "rate_limited": "Too many attempts. Please wait a minute and try again.",
+    "invalid_password": "The password is incorrect.",
+    "already_favorited": "Already in your favorites.",
+    "already_in_collection": "Already in this collection.",
+    "collection_exists": "You already have a collection with this name.",
+    "limit_reached": "You have reached the limit for this list.",
+    "network": "Could not reach the server. Please check your connection."
+  },
+  "favorites": {
+    "added": "Saved to favorites",
+    "removed": "Removed from favorites",
+    "remove": "Remove from favorites",
+    "subtitle": "Resources you saved. Texts are loaded from the source each time, so they stay up to date.",
+    "emptyTitle": "No favorites yet",
+    "emptyText": "Use the bookmark button on any verse, dua or hadith to save it here.",
+    "emptyTab": "Nothing saved in this section yet.",
+    "unavailable": "The content of this resource is temporarily unavailable. Its reference is kept."
+  },
+  "history": {
+    "subtitle": "Your recent searches. Only you can see them, and you can delete them at any time.",
+    "disabled": "Search history is turned off in your profile; new searches are not saved.",
+    "clear": "Clear history",
+    "clearConfirm": "Delete your whole search history?",
+    "emptyTitle": "No searches yet",
+    "emptyText": "Searches you make while logged in will appear here.",
+    "repeat": "Search again",
+    "deleteOne": "Delete “{{query}}” from history",
+    "loadMore": "Load older searches"
+  },
+  "collections": {
+    "subtitle": "Organise saved resources into your own collections.",
+    "addTo": "Add to collection",
+    "added": "Added to “{{name}}”",
+    "none": "You have no collections yet. Create one below.",
+    "newName": "New collection name",
+    "create": "Create",
+    "items_one": "{{count}} item",
+    "items_other": "{{count}} items",
+    "emptyTitle": "No collections yet",
+    "emptyText": "Create a collection, then use the folder button on any resource to add it.",
+    "notFound": "Collection not found",
+    "delete": "Delete collection",
+    "deleteConfirm": "Delete this collection? Its resources stay in the source.",
+    "emptyItems": "This collection is empty",
+    "emptyItemsText": "Use the folder button on any resource to add it here.",
+    "removeItem": "Remove from collection"
+  },
+  "profile": {
+    "account": "Account",
+    "memberSince": "Member since",
+    "preferences": "Preferences",
+    "language": "Interface language",
+    "historyEnabled": "Save my search history",
+    "historyHelp": "When off, new searches are not stored. Existing history stays until you clear it.",
+    "changePassword": "Change password",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "passwordChanged": "Password changed",
+    "deleteTitle": "Delete account",
+    "deleteText": "This permanently deletes your account, favorites, collections and search history. It cannot be undone.",
+    "deleteButton": "Delete my account"
+  }
+}

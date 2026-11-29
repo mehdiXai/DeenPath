@@ -1,0 +1,178 @@
+[
+  {
+    "slug": "patience", "icon": "Hourglass", "sort_order": 1,
+    "name_en": "Patience", "name_ar": "الصبر",
+    "description_en": "Resources that mention patience and perseverance through hardship.",
+    "description_ar": "مصادر تتحدث عن الصبر والثبات عند الشدائد.",
+    "resource_types": ["quran", "hadith", "dua"], "ummah_dua_category": null,
+    "keywords": {
+      "en": ["patience", "patient", "sabr", "perseverance", "steadfast", "hardship"],
+      "ar": ["الصبر", "صبر", "الصابرين", "صابر", "الثبات", "الشدة", "ابتلاء"]
+    }
+  },
+  {
+    "slug": "gratitude", "icon": "HandHeart", "sort_order": 2,
+    "name_en": "Gratitude", "name_ar": "الشكر",
+    "description_en": "Verses, supplications and hadith about thankfulness and praise.",
+    "description_ar": "آيات وأدعية وأحاديث عن الشكر والحمد.",
+    "resource_types": ["quran", "dua", "hadith"], "ummah_dua_category": "gratitude",
+    "keywords": {
+      "en": ["gratitude", "grateful", "thankful", "thanks", "shukr", "praise"],
+      "ar": ["الشكر", "شكر", "الحمد", "حمد", "الشاكرين", "نعمة", "النعم"]
+    }
+  },
+  {
+    "slug": "forgiveness", "icon": "Sparkles", "sort_order": 3,
+    "name_en": "Forgiveness", "name_ar": "المغفرة",
+    "description_en": "Resources about seeking forgiveness and forgiving others.",
+    "description_ar": "مصادر عن طلب المغفرة والعفو عن الآخرين.",
+    "resource_types": ["quran", "dua", "hadith"], "ummah_dua_category": "forgiveness",
+    "keywords": {
+      "en": ["forgiveness", "forgive", "forgiving", "pardon", "istighfar", "mercy"],
+      "ar": ["المغفرة", "مغفرة", "الاستغفار", "استغفار", "العفو", "عفو", "غفران"]
+    }
+  },
+  {
+    "slug": "repentance", "icon": "Undo2", "sort_order": 4,
+    "name_en": "Repentance", "name_ar": "التوبة",
+    "description_en": "Resources about turning back to Allah in repentance.",
+    "description_ar": "مصادر عن التوبة والرجوع إلى الله.",
+    "resource_types": ["quran", "hadith", "dua"], "ummah_dua_category": "forgiveness",
+    "keywords": {
+      "en": ["repentance", "repent", "tawbah", "turn back", "sin", "sins"],
+      "ar": ["التوبة", "توبة", "تاب", "التائبين", "الذنوب", "ذنب"]
+    }
+  },
+  {
+    "slug": "family", "icon": "Users", "sort_order": 5,
+    "name_en": "Family", "name_ar": "الأسرة",
+    "description_en": "Resources about family ties, relatives and children.",
+    "description_ar": "مصادر عن صلة الرحم والأقارب والأبناء.",
+    "resource_types": ["quran", "hadith", "dua"], "ummah_dua_category": "marriage",
+    "keywords": {
+      "en": ["family", "kinship", "relatives", "children", "ties of kinship", "household"],
+      "ar": ["الأسرة", "أسرة", "العائلة", "صلة الرحم", "الأقارب", "الأبناء", "الأولاد"]
+    }
+  },
+  {
+    "slug": "parents", "icon": "Heart", "sort_order": 6,
+    "name_en": "Parents", "name_ar": "بر الوالدين",
+    "description_en": "Resources about honouring and caring for parents.",
+    "description_ar": "مصادر عن بر الوالدين والإحسان إليهما.",
+    "resource_types": ["quran", "hadith", "dua"], "ummah_dua_category": "parents",
+    "keywords": {
+      "en": ["parents", "mother", "father", "kindness to parents", "honor parents"],
+      "ar": ["الوالدين", "بر الوالدين", "الأم", "الأب", "أمي", "أبي", "والدي"]
+    }
+  },
+  {
+    "slug": "marriage", "icon": "HeartHandshake", "sort_order": 7,
+    "name_en": "Marriage", "name_ar": "الزواج",
+    "description_en": "Resources about marriage and married life.",
+    "description_ar": "مصادر عن الزواج والحياة الزوجية.",
+    "resource_types": ["quran", "dua", "hadith"], "ummah_dua_category": "marriage",
+    "keywords": {
+      "en": ["marriage", "spouse", "wife", "husband", "wedding", "spouses"],
+      "ar": ["الزواج", "زواج", "الزوج", "الزوجة", "زوجي", "زوجتي", "النكاح"]
+    }
+  },
+  {
+    "slug": "travel", "icon": "Plane", "sort_order": 8,
+    "name_en": "Travel", "name_ar": "السفر",
+    "description_en": "Supplications and resources for journeys and travellers.",
+    "description_ar": "أدعية ومصادر للسفر والمسافرين.",
+    "resource_types": ["dua", "quran", "hadith"], "ummah_dua_category": "travel",
+    "keywords": {
+      "en": ["travel", "journey", "traveling", "traveller", "trip", "riding"],
+      "ar": ["السفر", "سفر", "رحلة", "الرحلة", "مسافر", "المسافر", "أسافر"]
+    }
+  },
+  {
+    "slug": "sleep", "icon": "Moon", "sort_order": 9,
+    "name_en": "Sleep", "name_ar": "النوم",
+    "description_en": "Supplications before sleeping and upon waking.",
+    "description_ar": "أدعية قبل النوم وعند الاستيقاظ.",
+    "resource_types": ["dua", "hadith"], "ummah_dua_category": "sleep",
+    "keywords": {
+      "en": ["sleep", "sleeping", "bed", "bedtime", "waking", "night"],
+      "ar": ["النوم", "نوم", "أنام", "قبل النوم", "الاستيقاظ", "الفراش"]
+    }
+  },
+  {
+    "slug": "morning", "icon": "Sunrise", "sort_order": 10,
+    "name_en": "Morning", "name_ar": "الصباح",
+    "description_en": "Morning remembrances and supplications.",
+    "description_ar": "أذكار وأدعية الصباح.",
+    "resource_types": ["dua"], "ummah_dua_category": "morning",
+    "keywords": {
+      "en": ["morning", "dawn", "morning adhkar", "remembrance"],
+      "ar": ["الصباح", "صباح", "أذكار الصباح", "الفجر"]
+    }
+  },
+  {
+    "slug": "evening", "icon": "Sunset", "sort_order": 11,
+    "name_en": "Evening", "name_ar": "المساء",
+    "description_en": "Evening remembrances and supplications.",
+    "description_ar": "أذكار وأدعية المساء.",
+    "resource_types": ["dua"], "ummah_dua_category": "evening",
+    "keywords": {
+      "en": ["evening", "dusk", "evening adhkar", "remembrance"],
+      "ar": ["المساء", "مساء", "أذكار المساء", "المغرب"]
+    }
+  },
+  {
+    "slug": "prayer", "icon": "Compass", "sort_order": 12,
+    "name_en": "Prayer", "name_ar": "الصلاة",
+    "description_en": "Resources about prayer and supplications said in and after it.",
+    "description_ar": "مصادر عن الصلاة والأدعية فيها وبعدها.",
+    "resource_types": ["quran", "dua", "hadith"], "ummah_dua_category": "prayer",
+    "keywords": {
+      "en": ["prayer", "salah", "salat", "pray", "prostration", "worship"],
+      "ar": ["الصلاة", "صلاة", "الصلوات", "السجود", "الركوع", "أصلي"]
+    }
+  },
+  {
+    "slug": "knowledge", "icon": "BookOpen", "sort_order": 13,
+    "name_en": "Knowledge", "name_ar": "العلم",
+    "description_en": "Resources about seeking and valuing beneficial knowledge.",
+    "description_ar": "مصادر عن طلب العلم النافع وفضله.",
+    "resource_types": ["quran", "hadith", "dua"], "ummah_dua_category": "knowledge",
+    "keywords": {
+      "en": ["knowledge", "learning", "learn", "scholars", "wisdom", "study"],
+      "ar": ["العلم", "علم", "طلب العلم", "التعلم", "العلماء", "الحكمة", "الدراسة"]
+    }
+  },
+  {
+    "slug": "charity", "icon": "HandCoins", "sort_order": 14,
+    "name_en": "Charity", "name_ar": "الصدقة",
+    "description_en": "Resources about giving charity and spending for good.",
+    "description_ar": "مصادر عن الصدقة والإنفاق في الخير.",
+    "resource_types": ["quran", "hadith"], "ummah_dua_category": null,
+    "keywords": {
+      "en": ["charity", "sadaqah", "zakat", "spend", "giving", "poor"],
+      "ar": ["الصدقة", "صدقة", "الزكاة", "الإنفاق", "التصدق", "الفقراء"]
+    }
+  },
+  {
+    "slug": "kindness", "icon": "HandHelping", "sort_order": 15,
+    "name_en": "Kindness", "name_ar": "الإحسان واللطف",
+    "description_en": "Resources about kindness, gentleness and good character.",
+    "description_ar": "مصادر عن الإحسان والرفق وحسن الخلق.",
+    "resource_types": ["quran", "hadith"], "ummah_dua_category": null,
+    "keywords": {
+      "en": ["kindness", "kind", "gentle", "gentleness", "good character", "neighbor"],
+      "ar": ["الإحسان", "اللطف", "الرفق", "حسن الخلق", "الأخلاق", "الجار", "الرحمة"]
+    }
+  },
+  {
+    "slug": "faith", "icon": "ShieldCheck", "sort_order": 16,
+    "name_en": "Faith", "name_ar": "الإيمان",
+    "description_en": "Resources about faith, belief and trust in Allah.",
+    "description_ar": "مصادر عن الإيمان والتوكل على الله.",
+    "resource_types": ["quran", "hadith", "dua"], "ummah_dua_category": "guidance",
+    "keywords": {
+      "en": ["faith", "belief", "believers", "iman", "trust in Allah", "tawakkul", "guidance"],
+      "ar": ["الإيمان", "إيمان", "المؤمنين", "التوكل", "اليقين", "الهداية"]
+    }
+  }
+]
